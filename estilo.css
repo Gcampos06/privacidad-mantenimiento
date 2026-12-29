@@ -51,8 +51,11 @@ button { font:inherit; color:inherit; cursor:pointer; }
 details { border-top:1px solid var(--linea); } details:last-child { border-bottom:1px solid var(--linea); }
 summary { cursor:pointer; padding:18px 0; font-size:1.15rem; font-weight:600; } summary:hover { color:var(--rojo); } details p { padding:0 0 20px; max-width:44rem; color:var(--suave); }
 
+.importante { background:var(--amarillo); padding:clamp(44px,6vw,72px) var(--lado); } .importante > div { max-width:1160px; margin:auto; display:grid; gap:16px; }
+.importante p { max-width:46rem; font-size:1.1rem; overflow-wrap:anywhere; } .importante a { color:var(--tinta); font-weight:600; }
+
 .pie { background:var(--tinta); color:#fff; padding:clamp(44px,6vw,72px) var(--lado) 28px; } .pie a { color:var(--amarillo); } .pie :focus-visible { outline-color:var(--amarillo); }
-.pie-dentro { max-width:1160px; margin:auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:36px; } .pie-dentro > div { display:grid; gap:12px; } .pie h2 { font-size:1.8rem; }
+.pie-dentro { max-width:1160px; margin:auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:36px; } .pie-dentro > div { display:grid; align-content:start; gap:12px; } .pie h2 { font-size:1.8rem; }
 .pie nav { display:grid; align-content:start; } .pie nav a { color:#fff; padding:8px 0; text-decoration:none; } .pie nav a:hover { color:var(--amarillo); text-decoration:underline; }
 .correo { display:flex; flex-wrap:wrap; align-items:center; gap:12px; overflow-wrap:anywhere; } .copiar { min-height:44px; padding:0 16px; border:1px solid #7a6f60; border-radius:12px; background:none; } .copiar:hover { border-color:var(--amarillo); }
 .nota { max-width:1160px; margin:36px auto 0; padding-top:20px; border-top:1px solid #4a4136; font-size:.9rem; color:#cfc6b6; }
