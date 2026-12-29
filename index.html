@@ -3,76 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad · MantenimientoGeneral</title>
-<style>
-  :root { color-scheme: light dark; --fondo:#f6f7fb; --hoja:#fff; --texto:#1e1e2e; --suave:#5d5d6b; --linea:#e2e4ee; --acento:#b3442a; }
-  @media (prefers-color-scheme: dark) { :root { --fondo:#0b0c12; --hoja:#171823; --texto:#f2f2f7; --suave:#ababba; --linea:#323448; --acento:#ff9a80; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.65 system-ui, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
-  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .25rem; }
-  h2 { font-size:1.2rem; margin:2.2rem 0 .5rem; padding-top:1.4rem; border-top:1px solid var(--linea); }
-  .fecha { color:var(--suave); margin:0 0 1.5rem; }
-  .resumen { background:var(--hoja); border:1px solid var(--linea); border-radius:14px; padding:1rem 1.25rem; }
-  ul { padding-left:1.25rem; } li { margin:.45rem 0; }
-  a { color:var(--acento); }
-</style>
+<title>MantenimientoGeneral</title>
+<meta name="description" content="App para Android que lleva el mantenimiento, los gastos, los viajes y los documentos de tus autos.">
+<meta name="theme-color" content="#fddd00">
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main>
-<h1>Política de privacidad</h1>
-<p class="fecha">Aplicación MantenimientoGeneral, para Android. Última actualización: 29 de diciembre de 2026.</p>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="index.html"><img src="img/icono.png" alt="" width="40" height="40"><span>MantenimientoGeneral</span></a>
+  <button class="abrir" id="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#funciones">Funciones</a>
+    <a href="#diagnostico">Diagnóstico</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="privacidad.html">Privacidad</a>
+    <a class="boton" href="#contacto">Contacto</a>
+  </nav>
+</header>
+<main id="contenido">
+<section class="portada">
+  <div class="portada-texto">
+    <h1>Tu auto al día, sin adivinar</h1>
+    <p>Lleva el mantenimiento, los gastos, los viajes y los documentos de todos tus autos en una sola app para Android.</p>
+    <p class="acciones"><a class="boton" href="#funciones">Ver cómo funciona</a><a class="enlace" href="privacidad.html">Cómo cuidamos tus datos</a></p>
+    <p class="pronto">Próximamente en Google Play</p>
+  </div>
+  <div class="telefonos">
+    <button type="button" class="telefono" data-img="img/gastos.webp" aria-label="Ampliar captura: Pantalla de gastos del mes"><img src="img/gastos.webp" alt="Pantalla de gastos del mes" width="660" height="1428"></button>
+    <button type="button" class="telefono" data-img="img/inicio.webp" aria-label="Ampliar captura: Pantalla de inicio con un Toyota Corolla al día"><img src="img/inicio.webp" alt="Pantalla de inicio con un Toyota Corolla al día" width="660" height="1428"></button>
+    <button type="button" class="telefono" data-img="img/viajes.webp" aria-label="Ampliar captura: Pantalla de viajes"><img src="img/viajes.webp" alt="Pantalla de viajes" width="660" height="1428"></button>
+  </div>
+</section>
 
-<div class="resumen">
-<p><strong>En resumen:</strong> tus datos se guardan cifrados en tu teléfono. La aplicación no tiene cuentas ni servidores propios, no muestra anuncios y no vende tus datos. Solo sale información del teléfono en los casos que se explican abajo.</p>
-</div>
+<section class="funciones" id="funciones">
+  <h2>Todo lo de tu auto, en orden</h2>
+  <div class="pestanas" role="tablist" aria-label="Funciones">
+      <button type="button" role="tab" id="t-mantenimiento" aria-controls="p-mantenimiento" aria-selected="true">Mantenimiento</button>
+      <button type="button" role="tab" id="t-gastos" aria-controls="p-gastos" aria-selected="false">Gastos</button>
+      <button type="button" role="tab" id="t-recorridos" aria-controls="p-recorridos" aria-selected="false">Viajes</button>
+      <button type="button" role="tab" id="t-documentacion" aria-controls="p-documentacion" aria-selected="false">Documentos</button>
+  </div>
+  <div class="paneles">
+    <article class="panel" role="tabpanel" id="p-mantenimiento" aria-labelledby="t-mantenimiento">
+      <div><h3>Sabe qué le toca y cuándo</h3><p>El plan cambia según el motor de tu auto. La app calcula el próximo servicio por distancia y por tiempo, y te avisa.</p></div>
+      <button type="button" class="telefono" data-img="img/mantenimiento.webp" aria-label="Ampliar captura: Lista de servicios recomendados para un Toyota Corolla"><img src="img/mantenimiento.webp" alt="Lista de servicios recomendados para un Toyota Corolla" width="660" height="1428" loading="lazy"></button>
+    </article>
+    <article class="panel" role="tabpanel" id="p-gastos" aria-labelledby="t-gastos">
+      <div><h3>Mira en qué se va el dinero</h3><p>Combustible, servicios y facturas, mes por mes. También puedes sacar un Excel con gráficas.</p></div>
+      <button type="button" class="telefono" data-img="img/gastos.webp" aria-label="Ampliar captura: Resumen de gastos de diciembre con gráfica por categoría"><img src="img/gastos.webp" alt="Resumen de gastos de diciembre con gráfica por categoría" width="660" height="1428" loading="lazy"></button>
+    </article>
+    <article class="panel" role="tabpanel" id="p-recorridos" aria-labelledby="t-recorridos">
+      <div><h3>Registra cada recorrido</h3><p>Mide la distancia y calcula cuánto gastaste en gasolina. Al terminar, guarda dónde quedó estacionado el auto.</p></div>
+      <button type="button" class="telefono" data-img="img/recorridos.webp" aria-label="Ampliar captura: Historial de viajes con distancia y costo"><img src="img/recorridos.webp" alt="Historial de viajes con distancia y costo" width="660" height="1428" loading="lazy"></button>
+    </article>
+    <article class="panel" role="tabpanel" id="p-documentacion" aria-labelledby="t-documentacion">
+      <div><h3>Placa y póliza a la mano</h3><p>Guarda fotos o PDF de tus documentos y recibe un aviso antes de que se venzan.</p></div>
+      <button type="button" class="telefono" data-img="img/documentacion.webp" aria-label="Ampliar captura: Placa, póliza y licencia con su fecha de vencimiento"><img src="img/documentacion.webp" alt="Placa, póliza y licencia con su fecha de vencimiento" width="660" height="1428" loading="lazy"></button>
+    </article>
+  </div>
+</section>
 
-<h2>Quién es responsable</h2>
-<p>El desarrollador de MantenimientoGeneral. Contacto: <a href="mailto:soportemantenimientogeneral@gmail.com">soportemantenimientogeneral@gmail.com</a></p>
+<section class="diagnostico" id="diagnostico">
+  <div class="diag-dentro">
+    <button type="button" class="telefono" data-img="img/diagnostico.webp" aria-label="Ampliar captura: Diagnóstico con cuatro fallas explicadas"><img src="img/diagnostico.webp" alt="Diagnóstico con cuatro fallas explicadas" width="660" height="1428" loading="lazy"></button>
+    <div>
+      <h2>¿Se encendió el “check engine”?</h2>
+      <p>Conecta un lector OBD2 y la app te explica la falla en palabras sencillas.</p>
+      <ul>
+        <li><strong>Qué tan urgente es.</strong> Si debes parar, ir pronto al taller o si puede esperar.</li>
+        <li><strong>Compara con el taller.</strong> Escribes el código que te dieron y ves si coincide.</li>
+        <li><strong>Envíalo a tu mecánico.</strong> Sin tu placa ni tu número de chasis.</li>
+        <li><strong>Solo lee.</strong> No borra códigos ni cambia nada en el auto.</li>
+      </ul>
+      <p class="aviso">Es una orientación y no reemplaza la revisión de un mecánico. Lo que se puede leer depende del auto y del lector.</p>
+    </div>
+  </div>
+</section>
 
-<h2>Qué guarda la aplicación en tu teléfono</h2>
-<ul>
-<li>Tus vehículos: marca, modelo, año, motor, color, placa, número de chasis (si lo escribes), kilometraje y foto.</li>
-<li>Mantenimientos, gastos, cargas de combustible, facturas y documentos que agregues, como póliza, placa, licencia o cédula.</li>
-<li>Tus viajes: recorrido, distancia, duración, y el punto donde quedó estacionado el vehículo.</li>
-<li>Las lecturas del lector OBD2, si usas uno.</li>
-<li>El nombre que escribas en tu perfil y tus preferencias.</li>
-</ul>
-<p>Estos datos se guardan cifrados. El desarrollador no los recibe ni puede verlos.</p>
+<section class="datos">
+  <h2>Tus datos se quedan contigo</h2>
+  <p>Todo se guarda cifrado en tu teléfono. Sin cuentas, sin anuncios y sin vender tu información.</p>
+  <a class="boton" href="privacidad.html">Leer la política de privacidad</a>
+</section>
 
-<h2>Ubicación, también en segundo plano</h2>
-<p>La aplicación usa tu ubicación precisa para registrar el recorrido, la distancia y el lugar donde estacionaste. <strong>Mientras hay un viaje en curso, la sigue usando aunque la aplicación esté cerrada o no la estés usando</strong>, para que el recorrido quede completo cuando cambias de aplicación o apagas la pantalla. Durante el viaje verás una notificación.</p>
-<p>Un viaje empieza cuando tú lo inicias o, si lo configuras, cuando el teléfono se conecta al Bluetooth de tu vehículo. Los recorridos se guardan solo en tu teléfono. Puedes quitar el permiso cuando quieras en los ajustes de Android; el resto de la aplicación seguirá funcionando.</p>
+<section class="preguntas" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <div>
+    <details><summary>¿Mis datos se suben a internet?</summary><p>No. Se guardan cifrados en tu teléfono, sin crear una cuenta. Hay pocas excepciones, como el clima durante un viaje; están explicadas en la <a href="privacidad.html">política de privacidad</a>.</p></details>
+    <details><summary>¿Por qué pide la ubicación todo el tiempo?</summary><p>Para que el recorrido quede completo aunque cambies de aplicación o apagues la pantalla. Solo se usa mientras hay un viaje en curso, y puedes quitar el permiso cuando quieras.</p></details>
+    <details><summary>¿Puedo llevar varios autos?</summary><p>Sí. Cada uno tiene sus servicios, gastos, viajes y documentos por separado, en kilómetros o en millas.</p></details>
+    <details><summary>¿Qué lector OBD2 necesito?</summary><p>Uno compatible con ELM327, por WiFi o por Bluetooth clásico. Sin lector puedes ver un ejemplo dentro de la app.</p></details>
+    <details><summary>¿Qué pasa si cambio de teléfono?</summary><p>Puedes crear una copia de seguridad protegida con tu contraseña y restaurarla en el nuevo. Si olvidas la contraseña, nadie puede abrirla.</p></details>
+  </div>
+</section>
 
-<h2>Qué sale de tu teléfono</h2>
-<ul>
-<li><strong>Clima durante un viaje:</strong> tu zona aproximada (cerca de 1 km) se envía a <a href="https://open-meteo.com/en/terms">Open-Meteo</a> para saber el clima.</li>
-<li><strong>Nombre de la calle o zona:</strong> tu ubicación se envía al servicio de mapas de Android, normalmente de Google, para convertirla en una dirección.</li>
-<li><strong>Cuando abres un mapa:</strong> si buscas talleres o vuelves a tu vehículo, la ubicación pasa a la aplicación de mapas que elijas.</li>
-<li><strong>Cuando buscas en internet:</strong> algunos botones abren una búsqueda de Google con los datos de tu modelo.</li>
-<li><strong>Lectura de facturas:</strong> el texto de la foto se lee dentro del teléfono, y ni la foto ni su contenido se envían. El componente que lo hace, ML Kit de Google, envía a Google datos técnicos para diagnóstico y estadísticas de uso: modelo del teléfono, versión de Android, datos de la aplicación, rendimiento e identificadores de instalación. <a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=es-419">Más información de Google</a>.</li>
-<li><strong>Lo que tú compartes:</strong> informes, imágenes de recorridos, hojas de cálculo, diagnósticos y copias de seguridad se envían solo cuando tú lo decides, y a donde tú elijas.</li>
-</ul>
-<p>Los datos que reciben Google y Open-Meteo se rigen por sus propias políticas. Consulta la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</p>
-
-<h2>Permisos</h2>
-<ul>
-<li><strong>Ubicación:</strong> viajes, lugar de estacionamiento, clima y talleres cercanos.</li>
-<li><strong>Cámara:</strong> fotos de vehículos, facturas y documentos.</li>
-<li><strong>Bluetooth y aparatos cercanos:</strong> reconocer tu vehículo y conectarse al lector OBD2.</li>
-<li><strong>Notificaciones:</strong> recordatorios y viajes en curso.</li>
-<li><strong>Huella o rostro:</strong> bloquear la aplicación, si lo activas. La comprobación la hace Android; la aplicación nunca recibe tu huella ni tu rostro.</li>
-</ul>
-
-<h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
-<p>Tus datos permanecen en el teléfono hasta que los borres. Puedes eliminar cada vehículo y sus registros desde la aplicación, o borrarlo todo al desinstalarla o al borrar sus datos en los ajustes de Android. Los archivos que hayas exportado o compartido debes borrarlos tú donde los guardaste.</p>
-<p>Las copias de seguridad van cifradas con una contraseña que solo tú conoces. No podemos recuperarla.</p>
-
-<h2>Menores de edad</h2>
-<p>La aplicación está pensada para personas que conducen o administran vehículos. No está dirigida a niños.</p>
-
-<h2>Cambios</h2>
-<p>Si esta política cambia, publicaremos la nueva versión en esta página con su fecha.</p>
+<dialog id="visor" aria-label="Captura ampliada"><button type="button" id="cerrar-visor">Cerrar</button><img alt=""></dialog>
 </main>
+<footer class="pie" id="contacto">
+  <div class="pie-dentro">
+    <div>
+      <h2>¿Necesitas ayuda?</h2>
+      <p>Escríbenos con tu duda, un problema o una idea para la app.</p>
+      <p class="correo"><a href="mailto:soportemantenimientogeneral@gmail.com">soportemantenimientogeneral@gmail.com</a>
+      <button type="button" class="copiar" id="copiar" data-correo="soportemantenimientogeneral@gmail.com">Copiar correo</button></p>
+    </div>
+    <nav aria-label="Pie de página">
+      <a href="#funciones">Funciones</a>
+      <a href="#diagnostico">Diagnóstico OBD2</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="privacidad.html">Política de privacidad</a>
+    </nav>
+  </div>
+  <p class="nota">© 2026 MantenimientoGeneral. Las capturas usan datos de ejemplo. Las marcas de vehículos pertenecen a sus dueños.</p>
+</footer>
+<script src="pagina.js"></script>
 </body>
 </html>
